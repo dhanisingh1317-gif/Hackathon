@@ -8,6 +8,7 @@
   --text: #4a3f3f;
 }
 
+
 * {
   box-sizing: border-box;
 }
@@ -22,6 +23,33 @@ body {
 .bold-text {
   font-family: 'Playfair Display', serif;
   font-weight: 700;
+}
+
+.scroll-line {
+  position: relative;
+}
+
+.sticker {
+  position: absolute;
+  width: 500px;
+  z-index: 2;
+}
+
+.sticker-1 {
+  top: 10%;
+  left: 0%;
+}
+
+.sticker-2 {
+  top: 0%;
+  width: 300px;
+  right: 12%;
+}
+
+.sticker-3 {
+  bottom: 0%;
+  right: 0%;
+  width: 450px;
 }
 
 .cursive-text {
