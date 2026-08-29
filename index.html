@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>your perfect day</title>
+
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Dancing+Script:wght@500;700&family=Cedarville+Cursive&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section id="landing">
+    <div class="scroll-line active">
+      <h1 class="bold-text">Not feeling like the mood you planned for today?</h1>
+    </div>
+
+    <div class="scroll-line">
+      <h1 class="bold-text">Don't worry, we've got you.</h1>
+    </div>
+
+    <div class="scroll-line">
+      <h1 class="cursive-text">your day doesn't have to follow a fixed plan</h1>
+    </div>
+
+    <div class="scroll-line">
+      <h1 class="cursive-text">design ur perfect day, your way !</h1>
+      <button id="start-btn" class="main-btn">create my perfect day</button>
+    </div>
+  </section>
+
+
+  <section id="quiz" class="hidden">
+
+  
+    <div class="question active" data-q="1">
+      <h3>How are you feeling right now?</h3>
+      <div class="options">
+        <button class="option-btn" data-value="calm">Calm</button>
+        <button class="option-btn" data-value="energetic">Energetic</button>
+        <button class="option-btn" data-value="drained">Drained</button>
+        <button class="option-btn" data-value="excited">Excited</button>
+        <button class="option-btn" data-value="meh">Meh</button>
+        <button class="option-btn" data-value="feelings">In my feelings</button>
+      </div>
+    </div>
+
+    <div class="question" data-q="2">
+      <h3>What kind of energy do you want your day to have?</h3>
+      <div class="options">
+        <button class="option-btn" data-value="slow">Slow & peaceful</button>
+        <button class="option-btn" data-value="creative">Creative</button>
+        <button class="option-btn" data-value="adventurous">Adventurous</button>
+        <button class="option-btn" data-value="social">Social</button>
+        <button class="option-btn" data-value="productive">Productive</button>
+        <button class="option-btn" data-value="lazy">Absolutely lazy</button>
+      </div>
+    </div>
+
+
+    <div class="question" data-q="3">
+      <h3>How much social battery do you have?</h3>
+      <div class="options">
+        <button class="option-btn" data-value="100">100% , bring everyone</button>
+        <button class="option-btn" data-value="70">70% , a few people</button>
+        <button class="option-btn" data-value="40">40% , my close ones only</button>
+        <button class="option-btn" data-value="10">10% , please don't perceive me</button>
+      </div>
+    </div>
+
+    <div class="question" data-q="4">
+      <h3>What does your brain need today?</h3>
+      <div class="options">
+        <button class="option-btn" data-value="challenge">A challenge</button>
+        <button class="option-btn" data-value="reset">A reset</button>
+        <button class="option-btn" data-value="fun">Some fun</button>
+        <button class="option-btn" data-value="comfort">Some comfort</button>
+        <button class="option-btn" data-value="new">Something new</button>
+        <button class="option-btn" data-value="break">A break</button>
+      </div>
+    </div>
+
+    <button id="proceed-btn" class="main-btn hidden">Proceed ahead</button>
+  </section>
+
+
+  <section id="activities" class="hidden">
+    <h2 class="bold-text">what's on your plate today?</h2>
+
+    <table id="activity-table">
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Priority</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="activity-list">
+      </tbody>
+    </table>
+
+    <button id="add-row-btn">+ add task</button>
+    <button id="plan-btn" class="main-btn">Get My Perfect Day Plan</button>
+  </section>
+
+
+  <section id="results" class="hidden">
+
+    <div class="result-block" id="plan-block">
+      <h3 class="bold-text">your plan</h3>
+      <p id="plan-note"></p>
+      <ol id="plan-list"></ol>
+    </div>
+
+    <div class="result-block" id="song-block">
+      <h3 class="bold-text">put this on</h3>
+      <div id="vinyl"></div>
+      <p id="song-name"></p>
+      <a id="playlist-link" href="#" target="_blank">full playlist →</a>
+    </div>
+
+    <div class="result-block" id="mood-block">
+      <h3 class="bold-text">for your brain</h3>
+      <p id="mood-activity"></p>
+      <p id="social-note"></p>
+    </div>
+
+    <p id="mood-quote" class="cursive-quote"></p>
+    <p class="bold-text">Your day, your way. Now go make it a perfect one.</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+:root {
+  --pink: #ffd6e0;
+  --pink-deep: #ffb6c9;
+  --pink-dark: #fcc0c5;
+  --green: #cde8d0;
+  --green-deep: #a8d5ba;
+  --cream: #fff8f3;
+  --text: #4a3f3f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'Playfair Display', serif;
+}
+
+.bold-text {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+.cursive-text {
+  font-family: 'Dancing Script', cursive;
+  font-weight: 600;
+  color: #313d00;
+}
+
+.cursive-quote {
+  font-family: 'Cedarville Cursive', cursive;
+  font-size: 1.6rem;
+  margin-top: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+#landing {
+  min-height: 100vh;
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+}
+
+.scroll-line {
+  height: 100vh;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  background: url('images/bg1.jpeg') center/cover no-repeat;
+}
+
+.main-btn {
+  margin-top: 25px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 50px;
+  background: var(--pink-deep);
+  color: white;
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.main-btn:hover {
+  background: var(--green-deep);
+  transform: scale(1.05);
+}
+
+#quiz {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: var(--pink-dark);
+}
+
+.question {
+  display: none;
+  text-align: center;
+  animation: slideIn 0.4s ease;
+}
+
+.question.active {
+  display: block;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.option-btn {
+  padding: 12px 20px;
+  border-radius: 20px;
+  border: 2px solid var(--pink-deep);
+  background: white;
+  cursor: pointer;
+  font-family: 'Playfair Display', serif;
+  transition: 0.2s ease;
+}
+
+.option-btn:hover {
+  background: var(--pink);
+}
+
+.option-btn.selected {
+  background: var(--green-deep);
+  border-color: var(--green-deep);
+  color: white;
+}
+
+#activities {
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--pink-dark);
+}
+
+#activity-table {
+  width: 100%;
+  max-width: 500px;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+#activity-table th, #activity-table td {
+  padding: 10px;
+  border-bottom: 1px solid var(--pink);
+  text-align: left;
+}
+
+#activity-table input, #activity-table select {
+  width: 100%;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid var(--pink-deep);
+  font-family: inherit;
+}
+
+#add-row-btn {
+  align-self: flex-start;
+  margin-left: calc(50% - 250px);
+  background: none;
+  border: 2px dashed var(--green-deep);
+  border-radius: 12px;
+  padding: 8px 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+#results {
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  background: var(--pink-dark);
+}
+
+.result-block {
+  background: white;
+  border-radius: 24px;
+  padding: 25px 30px;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  text-align: center;
+}
+
+#vinyl {
+  width: 140px;
+  height: 140px;
+  margin: 15px auto;
+  border-radius: 50%;
+  background: radial-gradient(circle, #2b2b2b 28%, #555 29%, #555 60%, #2b2b2b 61%);
+  animation: spin 4s linear infinite;
+  animation-play-state: paused;
+}
+
+#vinyl.playing {
+  animation-play-state: running;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+#playlist-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #d97fa0;
+  text-decoration: none;
+  font-weight: 700;
+}
